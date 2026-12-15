@@ -1,0 +1,13 @@
+https://cloud.google.com/application/web3/faucet/ethereum/sepolia?utm_source=chatgpt.com
+
+https://sepolia-faucet.pk910.de/?utm_source=chatgpt.com
+
+
+Perform the following common procedure:
+1. Install MetaMask.
+2. Create a wallet.
+3. Enable the Sepolia test network.
+4. Obtain test ETH from a faucet.
+5. Create a second account.
+6. Transfer ETH between the two accounts.
+7. Verify the transaction on Etherscan.

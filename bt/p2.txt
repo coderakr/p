@@ -1,0 +1,214 @@
+# **Survey Report on Types of Blockchains and Their Real-Time Use Cases**
+
+## **1. Aim**
+
+To study the different types of blockchain technology, their characteristics, advantages, limitations and real-world applications in various industries.
+
+## **2. Introduction**
+
+Blockchain is a distributed ledger technology that stores transactional data in blocks. Each block is connected to the previous block using a cryptographic hash, making unauthorized modification of recorded data difficult to conceal.
+
+Blockchain technology provides transparency, security, traceability and distributed record-keeping. It is used in finance, healthcare, supply chain management, education and government services.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nist.gov\&sz=32)
+
+NIST
+
+
+
+## **3. Types of blockchain**
+
+### **A. Public blockchain**
+
+A public blockchain is an open blockchain network in which anyone can participate according to the network's protocol. It is generally decentralized and does not require permission from a central authority.
+
+**Characteristics:**
+
+- Open and permissionless participation.
+- Transparent transactions.
+- Distributed governance.
+- Uses consensus mechanisms such as Proof of Work or Proof of Stake.
+
+**Examples:** Bitcoin and Ethereum.
+
+**Real-world use cases:**
+
+- Bitcoin cryptocurrency transactions.
+- Ethereum smart contracts.
+- Decentralized Finance (DeFi).
+- Non-Fungible Tokens (NFTs).
+- International payments using stablecoins.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://ethereum.org\&sz=32)
+
+  ⁦ethereum.org⁩
+
+
+
+**Advantages:** Transparency, accessibility and decentralization.
+
+**Disadvantages:** Limited transaction throughput on some networks, transaction fees and limited privacy.
+
+### **B. Private blockchain**
+
+A private blockchain is a restricted blockchain network controlled by a single organization. Only authorized users can access and participate in the network.
+
+**Characteristics:**
+
+- Permissioned access.
+- Centralized administrative control.
+- Greater control over data privacy.
+- Potentially higher transaction processing speed.
+
+**Example:** A private network implemented using Hyperledger Fabric.
+
+**Real-world use cases:**
+
+- Internal banking operations.
+- Employee record management.
+- Healthcare record management.
+- Enterprise asset tracking.
+- Internal auditing.
+
+**Advantages:** Privacy, controlled access and efficient processing.
+
+**Disadvantages:** Reduced decentralization and dependence on the controlling organization.
+
+### **C. Consortium blockchain**
+
+A consortium blockchain is a permissioned blockchain managed jointly by multiple organizations instead of a single organization.
+
+**Characteristics:**
+
+- Shared governance.
+- Restricted network participation.
+- Collaborative transaction validation.
+- Suitable for inter-organizational operations.
+
+**Examples:** Global Shipping Business Network (GSBN) and multi-organization Hyperledger Fabric networks.
+
+**Real-world use cases:**
+
+- Interbank transactions.
+- Supply chain management.
+- Insurance claim processing.
+- International trade and logistics.
+
+**Real-world example:** GSBN uses blockchain technology to facilitate digital cargo release and information sharing among international shipping participants.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://gsbn.trade\&sz=32)
+
+Here to simplify trade for all
+
+
+
+**Advantages:** Shared control, improved collaboration and restricted data access.
+
+**Disadvantages:** Complex governance and dependence on cooperation between organizations.
+
+### **D. Hybrid blockchain**
+
+A hybrid blockchain combines features of public and private blockchain architectures. Organizations can keep confidential information private while making selected information publicly verifiable.
+
+**Characteristics:**
+
+- Combination of public and private access.
+- Selective transparency.
+- Controlled data sharing.
+- Flexible architecture.
+
+**Example:** XDC Network's hybrid blockchain architecture.
+
+**Real-world use cases:**
+
+- Trade finance.
+- Digital identity verification.
+- Land ownership verification.
+- Government document verification.
+- Educational certificate verification.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://docs.xdc.network\&sz=32)
+
+  docs.xdc.network
+
+
+
+**Advantages:** Flexibility, privacy and public verification.
+
+**Disadvantages:** Complex implementation and governance.
+
+## **4. Comparison of different types of blockchain**
+
+| Parameter    | Public            | Private                    | Consortium             | Hybrid            |
+| ------------ | ----------------- | -------------------------- | ---------------------- | ----------------- |
+| Access       | Everyone          | Authorized users           | Selected organizations | Selective access  |
+| Control      | Decentralized     | Single organization        | Multiple organizations | Mixed             |
+| Permission   | Permissionless    | Permissioned               | Permissioned           | Mixed             |
+| Transparency | High              | Restricted                 | Restricted             | Selective         |
+| Speed        | Network dependent | Generally high             | Generally high         | Network dependent |
+| Privacy      | Generally low     | High                       | High                   | Configurable      |
+| Example      | Ethereum          | Private Hyperledger Fabric | GSBN                   | XDC               |
+
+## **5. Real-world case studies**
+
+| Organization / Platform | Blockchain type                       | Application                                    |
+| ----------------------- | ------------------------------------- | ---------------------------------------------- |
+| Bitcoin                 | Public                                | Peer-to-peer digital payments                  |
+| Ethereum                | Public                                | Smart contracts and decentralized applications |
+| JPMorgan Kinexys        | Private                               | Banking and payment settlements                |
+| Walmart and IBM         | Consortium-style permissioned network | Food supply chain traceability                 |
+| GSBN                    | Consortium                            | International shipping and cargo management    |
+| XDC Network             | Hybrid architecture                   | Trade finance and asset tokenization           |
+
+Walmart has demonstrated blockchain-based tracking of mangoes and pork using Hyperledger Fabric. JPMorgan has implemented permissioned blockchain infrastructure for institutional payments.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.lfdecentralizedtrust.org\&sz=32)
+
+lfdecentralizedtrust.org+1
+
+
+
+## **6. Applications of blockchain technology**
+
+| Sector        | Application                        |
+| ------------- | ---------------------------------- |
+| Banking       | Secure payments and fund transfers |
+| Healthcare    | Patient record verification        |
+| Education     | Academic certificate verification  |
+| Agriculture   | Food product traceability          |
+| Government    | Digital identity and land records  |
+| Insurance     | Automated claim processing         |
+| Real estate   | Property ownership verification    |
+| Cybersecurity | Tamper-evident audit logs          |
+| Logistics     | Shipment tracking                  |
+| E-commerce    | Product authenticity verification  |
+
+## **7. Challenges of blockchain technology**
+
+- Scalability and performance limitations.
+- High energy consumption in Proof of Work networks.
+- Regulatory and legal challenges.
+- Smart contract vulnerabilities.
+- Lack of interoperability between blockchain networks.
+- Implementation and maintenance costs.
+- Data privacy concerns.
+
+## **8. Conclusion**
+
+The survey concludes that blockchain technology provides a secure and tamper-evident approach to distributed data management. Public blockchains are suitable for open decentralized applications, private blockchains for internal enterprise operations, consortium blockchains for collaboration between organizations, and hybrid blockchains for applications requiring both privacy and transparency.
+
+The selection of an appropriate blockchain depends on the application's security, scalability, accessibility and privacy requirements.
+
+## **9. References**
+
+1. [NIST – Blockchain Technology Overview](https://csrc.nist.gov/pubs/ir/8202/final?utm_source=chatgpt.com)
+2. [Ethereum Official Documentation](https://ethereum.org/?utm_source=chatgpt.com)
+3. [Hyperledger Fabric Documentation](https://hyperledger-fabric.readthedocs.io/?utm_source=chatgpt.com)
+4. [Global Shipping Business Network](https://gsbn.trade/?utm_source=chatgpt.com)
+5. [XDC Network Documentation](https://docs.xdc.network/?utm_source=chatgpt.com)
+
+## **10. Result**
+
+Different types of blockchain technology, their characteristics, advantages, disadvantages and real-world applications were successfully studied and compared.
+
+**Practical exam note:** This is a theoretical, survey-based practical. You do not need to write code, install MetaMask or perform any cryptocurrency transactions. You only need to prepare the report and understand the four types of blockchains with their examples.

@@ -1,0 +1,111 @@
+Procedure to deploy the smart contract
+Step 1: Compile and deploy
+1. Open Remix IDE.
+2. Create Bank.sol and paste the program.
+3. Open Solidity Compiler and compile the program.
+4. Open Deploy & Run Transactions.
+5. Select the environment.
+Configuration	Value
+Environment	Remix VM
+Account	Account 1
+Value	0 Wei
+Gas limit	Auto
+Contract	Bank
+6. Click Deploy.
+7. Expand the Bank contract under Deployed Contracts.
+Remix VM provides a local simulated Ethereum blockchain for testing. 
+Ethereum IDE 1 documentation
+
+Step 2: Deposit money
+Suppose you want to deposit 2 ETH.
+1. Enter 2 in the Value field.
+2. Change the unit from wei to ether.
+3. Click Transact next to deposit().
+Functions●
+
+deposit
+Transact
+
+
+Value
+2
+
+ether 
+
+
+
+Gas limit
+
+auto
+
+
+Step 3: Show balance
+Click Call next to showBalance().
+
+Expected output:
+0: uint256: 2000000000000000000
+
+
+The balance is returned in Wei.
+
+1 ETH = 10¹⁸ Wei
+Step 4: Withdraw money
+Suppose you want to withdraw 1 ETH.
+1. Set the Value field to 0.
+2. Enter 1000000000000000000 in the withdraw function input.
+3. Click Transact.
+●
+
+withdraw (uint256)
+
+amount (uint256)1000000000000000000
+
+Transact
+
+
+Value
+
+0 Wei
+
+
+Step 5: Check the updated balance
+Click Call next to showBalance() again.
+
+Expected output:
+0: uint256: 1000000000000000000
+
+
+5. Expected output and observation
+Customer bank balanceInitial balance
+
+0 ETH
+
+After depositing 2 ETH
+
+2 ETH
+
+After withdrawing 1 ETH
+
+1 ETH
+
+
+Operation	Amount	Bank balance
+Initial balance	—	0 ETH
+Deposit	2 ETH	2 ETH
+Withdraw	1 ETH	1 ETH
+Show balance	—	1 ETH
+Withdraw (insufficient balance)	3 ETH	Transaction reverted
+6. Deploy on Ethereum Sepolia test network
+Since the practical specifically mentions a test network, you can also deploy using MetaMask.
+1. Open MetaMask and select Sepolia.
+2. Ensure your wallet contains sufficient test ETH.
+3. In Remix, select Browser Extension as the environment.
+4. Connect MetaMask.
+5. Deploy the contract with Value set to 0.
+6. Confirm the transaction in MetaMask.
+7. Perform deposit and withdrawal operations using smaller amounts, such as 0.001 ETH.
+Sepolia is the recommended Ethereum testnet for smart contract development. 
+ethereum.org+1
+
+7. Result
+After successful execution, record that a bank account smart contract was implemented and deployed, and deposit, withdrawal and balance enquiry operations were successfully performed.
